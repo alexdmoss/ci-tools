@@ -166,10 +166,10 @@ RUN wget -q https://github.com/moby/buildkit/releases/download/${BK_VERSION}/bui
 COPY --from=uv /uv /uvx /usr/local/bin/
 
 # kics
-COPY --from=checkmarx/kics:v2.2.1@sha256:49ccc54b6ae7f5d5fc95e96f8f95c18c57f3bba047ab611a03d80792bdff6757 /app/bin/kics /usr/local/bin/kics
+COPY --from=checkmarx/kics:v2.2.2@sha256:fee5214efedb1793cca218d7b8c056cb4a0cdd53a869797b5a2366bf058da2c9 /app/bin/kics /usr/local/bin/kics
 
 # trivy
-COPY --from=aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb /usr/local/bin/trivy /usr/local/bin/trivy
+COPY --from=aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 /usr/local/bin/trivy /usr/local/bin/trivy
 
 # Install alexos-cli (last: the latest release is downloaded on every pipeline)
 ADD bin/alexos-cli /usr/local/bin/alexos-cli
