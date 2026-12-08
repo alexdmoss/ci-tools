@@ -166,7 +166,7 @@ RUN wget -q https://github.com/moby/buildkit/releases/download/${BK_VERSION}/bui
 COPY --from=uv /uv /uvx /usr/local/bin/
 
 # kics
-COPY --from=checkmarx/kics:v2.2.2@sha256:fee5214efedb1793cca218d7b8c056cb4a0cdd53a869797b5a2366bf058da2c9 /app/bin/kics /usr/local/bin/kics
+COPY --from=checkmarx/kics:v2.2.3@sha256:3a4b37f6dc3e76b0169130e670f439f6d58e3a297734ff9ce1ceac5430634120 /app/bin/kics /usr/local/bin/kics
 
 # trivy
 COPY --from=aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 /usr/local/bin/trivy /usr/local/bin/trivy
