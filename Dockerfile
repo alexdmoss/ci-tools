@@ -78,7 +78,7 @@ ENV PATH=$PATH:$GOROOT/bin
 # the Docker Hub image, which carries the same version numbers plus release timestamps
 ENV PATH=$PATH:/usr/local/google-cloud-sdk/bin
 # renovate: datasource=docker depName=google/cloud-sdk
-ARG GCLOUD_VERSION=590.0.1
+ARG GCLOUD_VERSION=596.0.1
 ADD https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-${GCLOUD_VERSION}-linux-x86_64.tar.gz /tmp/google-cloud-sdk.tar.gz
 RUN tar -C /usr/local --keep-old-files -xz -f /tmp/google-cloud-sdk.tar.gz && \
     gcloud config set --installation component_manager/disable_update_check true && \
